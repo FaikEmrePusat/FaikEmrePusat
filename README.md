@@ -4,6 +4,16 @@
 
 I came to cybersecurity through software. I studied computer programming at Ankara Yıldırım Beyazıt University and worked as a developer on company websites and internal tools. Today I focus on security operations: reading logs, understanding network traffic and investigating alerts.
 
+## TryHackMe
+
+I practice on TryHackMe every day and completed the Pre Security learning path. [View my TryHackMe profile](https://tryhackme.com/p/FPusat)
+
+- **SOC and incident response:** SOC L1 Alert Triage, SOC L1 Alert Reporting, Incident Response Fundamentals, MITRE, Cyber Kill Chain
+- **SIEM and logs:** Introduction to SIEM, Investigating with Splunk, Logs Fundamentals, Intro to Detection Engineering
+- **Network analysis:** Wireshark: The Basics, Wireshark: Packet Operations, Tcpdump: The Basics, Network Security Protocols
+- **Systems:** Windows Fundamentals, Windows PowerShell, Linux Fundamentals, Active Directory Basics
+- **Vulnerability management:** Nessus, Vulnerability Management, Nmap
+
 ## Hands-on lab work
 
 Completed in the OAK Academy Cyber Security Engineering program, in an authorized lab environment.
@@ -25,7 +35,6 @@ Completed in the OAK Academy Cyber Security Engineering program, in an authorize
 ## Currently
 
 - Preparing for CompTIA Security+
-- Practicing on TryHackMe, focusing on SOC alert triage, log analysis and network traffic
 - Looking for an internship or an entry-level role in security operations or IT security
 
 ## Contact
