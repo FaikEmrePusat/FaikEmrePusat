@@ -1,103 +1,35 @@
-<div align="center">
+# Faik Emre Pusat
 
-# 👋 Hello, I'm Faik Emre Pusat
+**Aspiring SOC Analyst with a software background**
 
-### 🛡️ Aspiring Junior SOC Analyst / Blue Team Specialist
-*Germany Junior SOC & Defensive Security Career Path · Formula and Data-Driven Competency Tracking*
+I came to cybersecurity through software. I studied computer programming at Ankara Yıldırım Beyazıt University and worked as a developer on company websites and internal tools. Today I focus on security operations: reading logs, understanding network traffic and investigating alerts.
 
-[![Live Dashboard](https://img.shields.io/badge/Live_Status_Dashboard-1a6b5c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://faikemrepusat.github.io/cyber-security-training/)
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-14212b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FaikEmrePusat/cyber-security-training)
+## Hands-on lab work
 
-</div>
+Completed in the OAK Academy Cyber Security Engineering program, in an authorized lab environment.
 
----
+- **Splunk SIEM:** Collected Windows Event Log, Sysmon and Linux auth logs, and built detection use cases for Windows brute force, suspicious PowerShell activity and SSH brute force.
+- **FortiGate:** Wrote least-privilege firewall policies and verified them in the firewall logs.
+- **Sophos EDR:** Configured endpoint protection policies and tested detection and host isolation.
+- **Nessus and Nmap:** Ran vulnerability scans on lab hosts, compared credentialed and uncredentialed results, and prioritized findings.
 
-## 🎯 Goals and Focus Area
-I am preparing for **Junior SOC Analyst / Incident Responder** positions in Germany's cybersecurity ecosystem. Instead of a traditional calendar-based cramming approach, I apply the Model 2.1 system built on **measurable competency (R score)**, the **FSRS spaced repetition algorithm**, and **concrete lab evidence**.
+## Tools and technologies
 
----
-
-## 🛠️ Technical Skills and Toolset
-
-| Area | Tools & Technologies |
+| Area | Tools |
 | :--- | :--- |
-| **Defensive & SOC** | ![EDR](https://img.shields.io/badge/EDR-Sophos%20%2F%20Defender-blue?style=flat-square) ![SIEM](https://img.shields.io/badge/SIEM-Splunk%20%2F%20Wazuh-orange?style=flat-square) ![Sysmon](https://img.shields.io/badge/Logging-Sysmon%20%2F%20WinEvent-success?style=flat-square) ![Wireshark](https://img.shields.io/badge/PCAP-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) |
-| **Systems & Server** | ![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%2F%20Debian-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows_Server-Active_Directory%20%2F%20GPO-0078D6?style=flat-square&logo=windows&logoColor=white) |
-| **Network Security** | ![Network](https://img.shields.io/badge/Network-TCP%2FIP%20%2F%20OSI%20%2F%20DNS-blue?style=flat-square) ![Firewall](https://img.shields.io/badge/Firewall-FortiGate%20%2F%20NGFW-red?style=flat-square) |
-| **Languages & Scripting** | ![Python](https://img.shields.io/badge/Python-Scripting%20%2F%20Automation-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
+| Log analysis and SIEM | Splunk, Sysmon, Windows Event Log, Linux auth logs |
+| Network security | TCP/IP, DNS, Wireshark, FortiGate |
+| Endpoint and vulnerability | Sophos EDR, Nessus, Nmap |
+| Software | Python, JavaScript, Git, Docker |
 
----
+## Currently
 
-<!-- AUTO:PLATFORMS -->
-## Platform Progress
+- Preparing for CompTIA Security+
+- Practicing on TryHackMe, focusing on SOC alert triage, log analysis and network traffic
+- Looking for an internship or an entry-level role in security operations or IT security
 
-*Lab platforms — auto-updated daily.*
+## Contact
 
-<table align="center"><tr>
-<td valign="top" align="center"><a href="https://tryhackme.com/p/FPusat"><img src="./assets/platform-thm.svg" alt="TryHackMe stats" width="270"/></a></td>
-<td valign="top" align="center"><a href="https://app.hackthebox.com/profile/FEPusa7"><img src="./assets/platform-htb.svg" alt="Hack The Box stats" width="270"/></a></td>
-<td valign="top" align="center"><a href="https://pwn.college/hacker/Pusat"><img src="./assets/platform-pwn.svg" alt="pwn.college stats" width="270"/></a></td>
-</tr></table>
-<!-- /AUTO:PLATFORMS -->
-
----
-
-<!-- AUTO:DURUM -->
-## SOC Ledger Dashboard
-
-Model **2.1** · Updated Sep 1, 2026
-
-[Live dashboard](https://faikemrepusat.github.io/cyber-security-training/) · [Source code](https://github.com/FaikEmrePusat/cyber-security-training)
-
-<details open><summary><b>Charts</b></summary>
-
-<p align="center">
-
-<img src="./assets/durum-summary.svg" alt="R score and dimensions" width="520"/>
-
-</p>
-
-<p align="center">
-
-<img src="./assets/durum-skills.svg" alt="Skills" width="520"/>
-
-<img src="./assets/durum-gates.svg" alt="Gate pipeline" width="520"/>
-
-</p>
-</details>
-
-| Dimension | Score | Target |
-| :--- | ---: | ---: |
-| Technical (T) | 1.9 | 5.8 |
-| Production (P) | 1 | 6.6 |
-| Language (L) | 2.6 | 7.5 |
-| Career (C) | 2 | 9 |
-
-**R:** 17.3 (Foundation setup) · **Streak:** 0 days · **Last 7 days:** 0 h
-
-No gates open yet · next 0 %25 · bottleneck: Unknown — ETA conditional
-<!-- /AUTO:DURUM -->
-
----
-
-## 📊 System I Built: SOC Ledger (durum-web, Model 2.1)
-The open-source cybersecurity competency tracking system I developed and use daily:
-
-- 🧠 **FSRS Spaced Repetition:** Memory stability engine optimized for the forgetting curve.
-- 📐 **Geometric Readiness Score ($R$):** Evidence-capped geometric mean of Technical ($T$), Production/Lab ($P$), Language ($L$), and Career ($C$) components.
-- 🚦 **Gate Pipeline (0-F):** Legal equivalence, technical lab depth, public project evidence, and job application gate requirements.
-- 🔄 **A/B Day Rhythm:** Topic Deepening and Comprehensive SOC Lab cycle that balances cognitive load.
-
-👉 **[Explore Live Status Dashboard](https://faikemrepusat.github.io/cyber-security-training/)**
-
----
-
-## 🌐 Languages & Communication
-- 🇩🇪 **German:** B1/B2 Targeted Study (Junior Blue Team communication level)
-- 🇬🇧 **English:** Technical & Professional Fluency (Documentation & Global Communication)
-
----
-
-<div align="center">
-  <i>"Progress not measured by data is merely a guess."</i>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/faik-emre-pusat-cyber-security/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/FPusat)
+[![Email](https://img.shields.io/badge/Email-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:faikemrep@gmail.com)
